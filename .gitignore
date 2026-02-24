@@ -1,0 +1,10 @@
+mobile.keras
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.DS_Store
+.streamlit/secrets.toml
